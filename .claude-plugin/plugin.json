@@ -1,0 +1,8 @@
+{
+  "name": "concise",
+  "description": "Concise communication mode. Cuts ~60-70% of tokens while keeping natural, readable English.",
+  "author": {
+    "name": "Wade Walters",
+    "url": "https://github.com/o4f6bgpac3"
+  }
+}

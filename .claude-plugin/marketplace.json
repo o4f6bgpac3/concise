@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "concise",
+  "description": "Concise communication mode for Claude Code. Cuts ~60-70% of tokens while keeping natural, readable English.",
+  "owner": {
+    "name": "Wade Walters",
+    "url": "https://github.com/o4f6bgpac3"
+  },
+  "plugins": [
+    {
+      "name": "concise",
+      "description": "Less verbose, still readable. Cut ~60-70% tokens. Natural English.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

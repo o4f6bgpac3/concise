@@ -1,0 +1,38 @@
+{
+  "name": "concise",
+  "version": "0.1.0",
+  "description": "Concise communication mode. Less verbose, still readable. Natural English.",
+  "author": {
+    "name": "Wade Walters",
+    "url": "https://github.com/o4f6bgpac3"
+  },
+  "homepage": "https://github.com/o4f6bgpac3/concise",
+  "repository": "https://github.com/o4f6bgpac3/concise",
+  "license": "MIT",
+  "keywords": [
+    "token-optimization",
+    "reduce-tokens",
+    "concise",
+    "claude-code",
+    "claude-code-skill",
+    "claude-code-plugin",
+    "cursor",
+    "codex",
+    "less-verbose",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Concise",
+    "shortDescription": "Less verbose. Still readable. Natural English.",
+    "longDescription": "Concise communication mode. Cuts filler and hedging while keeping proper grammar and flow. Ask for detail anytime.",
+    "developerName": "Wade Walters",
+    "category": "Productivity",
+    "capabilities": ["Write"],
+    "websiteURL": "https://github.com/o4f6bgpac3/concise",
+    "defaultPrompt": [
+      "Use concise mode. Drop filler. Keep natural readable English."
+    ],
+    "brandColor": "#3B82F6"
+  }
+}
